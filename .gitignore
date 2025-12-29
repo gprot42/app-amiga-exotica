@@ -2,3 +2,4 @@ amiga_music_by_author/
 *.lha
 __pycache__/
 .DS_Store
+.vscode/
